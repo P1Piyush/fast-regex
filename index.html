@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FastRegex - Live Regex Testing</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⚡ FastRegex</h1>
+            <p>Real-time regular expression testing and visualization</p>
+        </header>
+
+        <main>
+            <div class="input-group">
+                <label for="regex-input">Regular Expression</label>
+                <div class="regex-wrapper">
+                    <span class="slash">/</span>
+                    <input type="text" id="regex-input" placeholder="Enter your regex (e.g., \b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b)" value="\b[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}\b">
+                    <span class="slash">/</span>
+                    <input type="text" id="flags-input" placeholder="g" value="gi">
+                </div>
+                <div id="error-message" class="error-hidden">Invalid Regular Expression</div>
+            </div>
+
+            <div class="input-group">
+                <label for="test-string">Test String</label>
+                <div class="editor-container">
+                    <div id="highlights" class="highlights"></div>
+                    <textarea id="test-string" placeholder="Type text to test your regex here...">Contact me at piyush@example.com or support@test.org!</textarea>
+                </div>
+            </div>
+
+            <div class="results-panel">
+                <h3>Match Results</h3>
+                <div id="match-count">0 matches found</div>
+                <ul id="matches-list"></ul>
+            </div>
+        </main>
+
+        <footer>
+            <p>Built with ❤️ by P1Piyush</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
